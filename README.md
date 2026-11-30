@@ -2,7 +2,7 @@
 
 **Grow digital plants, earn GREEN tokens, and explore how a blockchain game fits together.**
 
-GrowQuest is a plant-themed game prototype for people interested in collectible digital plants and on-chain rewards. Its smart contracts let players mint plants with different rarities, lock them to earn tokens and experience, and use tokens to help plants grow. The web interface is currently a starter screen, so the project is best explored through its contracts and development tools.
+GrowQuest is a plant-themed game for people interested in collectible digital plants and on-chain rewards. Its smart contracts let players mint plants with different rarities, lock them to earn tokens and experience, and use tokens to help plants grow. The web interface is currently a starter screen, so the project is best explored through its contracts and development tools.
 
 ## What the contracts do
 
